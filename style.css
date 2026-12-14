@@ -37,5 +37,5 @@ body.welcome-active{overflow:hidden}
 
 
 /* Improve date readability on the maroon Shubh Vivah card */
-.event-card.featured .event-meta{color:var(--ivory);font-weight:600;}
+.event-card.featured .event-meta{color:#ffdf70;font-weight:700;}
 .event-card.featured .event-meta span{color:var(--gold-light);}
