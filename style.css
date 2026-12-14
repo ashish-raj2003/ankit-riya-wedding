@@ -34,3 +34,8 @@ footer{background:#1e0610;color:#b99b85;padding:28px 6vw;display:flex;align-item
 body.welcome-active{overflow:hidden}
 @keyframes welcomeRise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){.welcome-screen,.welcome-content,.welcome-button{transition:none;animation:none}}
+
+
+/* Improve date readability on the maroon Shubh Vivah card */
+.event-card.featured .event-meta{color:var(--ivory);font-weight:600;}
+.event-card.featured .event-meta span{color:var(--gold-light);}
